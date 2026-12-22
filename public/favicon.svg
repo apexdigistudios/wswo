@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="rim" x1="18%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="32%" stop-color="#DDE4ED"/>
+      <stop offset="58%" stop-color="#AEBBCC"/><stop offset="100%" stop-color="#EDF1F7"/>
+    </linearGradient>
+    <radialGradient id="face" cx="34%" cy="10%" r="96%">
+      <stop offset="0%" stop-color="#2E6BFF"/><stop offset="30%" stop-color="#0C46FF"/>
+      <stop offset="66%" stop-color="#0030E0"/><stop offset="100%" stop-color="#001480"/>
+    </radialGradient>
+    <clipPath id="center"><circle cx="200" cy="200" r="146"/></clipPath>
+  </defs>
+  <circle cx="200" cy="200" r="198" fill="url(#rim)"/>
+  <circle cx="200" cy="200" r="194" fill="none" stroke="#96A3B5" stroke-width="5.5" stroke-dasharray="3.6 3.6" opacity=".8"/>
+  <circle cx="200" cy="200" r="187" fill="url(#face)"/>
+  <g fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="800" text-anchor="middle">
+    <text x="200" y="52" font-size="25" letter-spacing="1">WORLD WIDE SOUL WINNERS</text>
+    <text x="200" y="360" font-size="31" letter-spacing="4">OUTREACH</text>
+  </g>
+  <circle cx="200" cy="200" r="151" fill="#FFFFFF"/>
+  <g clip-path="url(#center)">
+    <image xlink:href="/logo-center.png" href="/logo-center.png" x="46" y="46" width="308" height="308" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+  <circle cx="200" cy="200" r="146" fill="none" stroke="#000F44" stroke-width="7" opacity=".22"/>
+</svg>

@@ -1,0 +1,108 @@
+.revelation-width { width: 100%; max-width: 940px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); }
+.revelation-topbar { flex: none; padding-top: env(safe-area-inset-top); }
+.revelation-topbar > div { display: flex; min-height: 46px; align-items: center; justify-content: space-between; }
+.revelation-topbar > div > span { display: inline-flex; align-items: center; gap: 6px; color: #64748b; font-size: 11px; font-weight: 600; }
+.revelation-topbar > div > span svg { width: 14px; height: 14px; }
+.revelation-scroll { min-height: 0; flex: 1; overflow-y: auto; overscroll-behavior: contain; }
+.revelation-layout { padding-top: 7px; padding-bottom: 24px; }
+.revelation-album { display: grid; grid-template-columns: clamp(84px, 26vw, 125px) minmax(0, 1fr); align-items: center; gap: 17px; }
+.revelation-art { position: relative; width: 100%; aspect-ratio: 1; overflow: hidden; border-radius: 8px; box-shadow: 0 5px 12px #0d28551a; color: #f9f7ec; background: #0c2554; }
+.revelation-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.revelation-art-type { position: absolute; inset: 12% 10% auto; line-height: 1.05; }
+.revelation-art-type span { display: block; font-weight: 600; font-size: 6px; letter-spacing: .18em; }
+.revelation-art-type strong { display: block; margin-top: 2px; font-size: clamp(12px, 3.1vw, 15px); font-weight: 650; letter-spacing: -.045em; }
+.revelation-art-type i { display: block; width: 15%; height: 1px; margin-top: 6px; background: #d9e4eea8; }
+.revelation-description h1 { margin: 6px 0 4px; font-size: clamp(22px, 5.8vw, 32px); line-height: 1.1; font-weight: 800; letter-spacing: -.05em; }
+.revelation-author { color: #4e6078; font-size: 11.5px; font-weight: 550; line-height: 1.45; }
+.revelation-album-meta { margin-top: 5px; font-size: 10.5px; color: #64748b; font-weight: 500; }
+.revelation-album-meta span { padding: 0 4px; }
+.revelation-play-series { display: inline-flex; align-items: center; gap: 5px; min-height: 31px; margin-top: 10px; padding: 4px 12px; border-radius: 99px; background: #eaf0ff; color: #0038ff; font-size: 11px; font-weight: 750; }
+.revelation-play-series svg { height: 13px; width: 13px; }
+.revelation-list-heading { display: flex; align-items: baseline; justify-content: space-between; margin: 23px 0 12px; }
+.revelation-list-heading h2 { font-size: 16px; letter-spacing: -.025em; font-weight: 750; }
+.revelation-list-heading > span { font-size: 10px; font-weight: 600; letter-spacing: .09em; color: #768296; font-variant-numeric: tabular-nums; }
+.revelation-tracks ol { display: grid; gap: 8px; }
+.revelation-track { display: flex; width: 100%; min-height: 67px; align-items: center; gap: 12px; text-align: left; padding: 12px 14px; border-radius: 14px; border: 1px solid #e2e8f0; background: #fff; transition: border-color 200ms, transform 220ms cubic-bezier(.22,1,.36,1); }
+.revelation-track.current { border-color: #b4c7ff; background: #f5f8ff; }
+.revelation-track:hover { border-color: #a3b7dd; }
+.revelation-track:active { transform: scale(.99); }
+.revelation-track-num { align-self: center; font-size: 12px; font-variant-numeric: tabular-nums; font-weight: 650; letter-spacing: .025em; color: #78859b; }
+.revelation-track.current .revelation-track-num { color: #0038ff; }
+.revelation-track-name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 13px; font-weight: 700; line-height: 1.4; letter-spacing: -.018em; }
+.revelation-track-detail { display: flex; align-items: center; gap: 6px; margin-top: 4px; color: #64748b; font-size: 10.5px; font-variant-numeric: tabular-nums; }
+.revelation-track-detail i { width: 2px; height: 2px; background: #94a3b8; border-radius: 50%; }
+.revelation-track-play, .revelation-main-play { display: grid; place-items: center; flex: none; border-radius: 50%; background: #0038ff; color: white; }
+.revelation-track-play { width: 32px; height: 32px; }
+.revelation-track-play svg { width: 16px; height: 16px; }
+.revelation-player { flex: none; position: relative; z-index: 2; border-top: 1px solid #dfe6ef; background: #fff; padding: 13px 0 max(12px, env(safe-area-inset-bottom)); box-shadow: 0 -5px 20px #162d4e04; }
+.revelation-player-info { display: flex; align-items: center; gap: 10px; }
+.revelation-art.miniature { width: 45px; height: 45px; flex: none; border-radius: 6px; box-shadow: none; }
+.revelation-art.miniature .revelation-art-type span { font-size: 3px; }
+.revelation-art.miniature .revelation-art-type strong { font-size: 6px; }
+.revelation-art.miniature .revelation-art-type i { margin-top: 3px; }
+.revelation-now { display: flex; align-items: center; gap: 5px; color: #0038ff; font-size: 8px; line-height: 1.3; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.revelation-now > span:last-child { color: #64748b; font-size: 8px; letter-spacing: .035em; font-weight: 600; }
+.revelation-now .media-sound-wave { width: 11px; height: 10px; gap: 1px; }
+.revelation-now .media-sound-wave i { width: 2px; height: 4px; }
+.revelation-now .media-sound-wave i:nth-child(2) { height: 9px; }
+.revelation-now .media-sound-wave i:nth-child(3) { height: 7px; }
+.revelation-player-info h2 { margin: 3px 0 1px; font-size: 13px; line-height: 1.4; font-weight: 750; letter-spacing: -.02em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.revelation-player-author { font-size: 10.5px; color: #64748b; }
+.revelation-notes { display: grid; place-items: center; flex: none; width: 36px; height: 40px; color: #63738a; border-radius: 8px; }
+.revelation-notes:hover { background: #eef3ff; color: #0038ff; }
+.revelation-notes svg { width: 19px; height: 19px; }
+.revelation-seek { margin-top: 9px; }
+.revelation-seek input { appearance: none; display: block; height: 22px; width: 100%; border: 0; padding: 0; background: transparent; cursor: pointer; accent-color: #0038ff; }
+.revelation-seek input::-webkit-slider-runnable-track { height: 4px; border-radius: 9px; background: linear-gradient(to right, #0038ff var(--track-progress), #e3e9f2 var(--track-progress)); }
+.revelation-seek input::-webkit-slider-thumb { appearance: none; width: 12px; height: 12px; margin-top: -4px; background: #0038ff; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #0038ff; }
+.revelation-seek input::-moz-range-track { height: 4px; border-radius: 9px; background: #e3e9f2; }
+.revelation-seek input::-moz-range-progress { height: 4px; background: #0038ff; border-radius: 9px; }
+.revelation-seek input::-moz-range-thumb { width: 10px; height: 10px; background: #0038ff; border: 2px solid white; border-radius: 50%; }
+.revelation-times { display: flex; justify-content: space-between; color: #64748b; font-size: 10px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.revelation-times span:first-child { color: #0038ff; }
+.revelation-transport { display: flex; align-items: center; justify-content: space-between; gap: 5px; margin-top: 5px; }
+.revelation-speed { min-width: 43px; height: 32px; border-radius: 99px; background: #f1f4f9; color: #34445c; font-size: 11.5px; font-variant-numeric: tabular-nums; font-weight: 750; }
+.revelation-transport-core { display: flex; align-items: center; gap: 2px; }
+.revelation-skip { display: grid; place-items: center; height: 44px; width: 37px; color: #42516a; border-radius: 50%; }
+.revelation-skip:hover { color: #0038ff; }
+.revelation-main-play { width: 45px; height: 45px; box-shadow: 0 4px 10px #0038ff22; transition: transform 180ms; }
+.revelation-main-play:active { transform: scale(.94); }
+.revelation-player .media-save-button { min-height: 33px; font-size: 10.5px; padding: 6px 9px; }
+@media (max-width: 360px) {
+  .revelation-album { grid-template-columns: 80px minmax(0, 1fr); gap: 12px; }
+  .revelation-track { gap: 9px; padding: 10px 12px; }
+  .revelation-player .media-save-button { font-size: 10px; line-height: 1.3; padding-inline: 7px; gap: 4px; white-space: nowrap; }
+  .revelation-speed { min-width: 38px; }
+  .revelation-skip { width: 34px; }
+  .revelation-transport-core { gap: 0; }
+}
+@media (min-width: 700px) {
+  .revelation-topbar > div { min-height: 66px; }
+  .revelation-layout { display: grid; grid-template-columns: minmax(175px, .54fr) minmax(0, 1fr); gap: clamp(24px, 4.4vw, 60px); padding-top: 15px; }
+  .revelation-album { display: block; }
+  .revelation-album .revelation-art { border-radius: 12px; max-width: 245px; }
+  .revelation-art-type strong { font-size: 27px; }
+  .revelation-art-type span { font-size: 10px; }
+  .revelation-description { margin-top: 21px; }
+  .revelation-author { font-size: 13px; }
+  .revelation-album-meta { font-size: 12px; }
+  .revelation-play-series { min-height: 37px; font-size: 12px; }
+  .revelation-list-heading { margin: 0 0 15px; }
+  .revelation-list-heading h2 { font-size: 20px; }
+  .revelation-tracks ol { gap: 11px; }
+  .revelation-track { min-height: 78px; padding: 14px 19px; gap: 17px; }
+  .revelation-track-play { width: 36px; height: 36px; }
+  .revelation-track-name { font-size: 14px; }
+  .revelation-player { padding: 17px 0 max(17px, env(safe-area-inset-bottom)); }
+  .revelation-player > .revelation-width { display: grid; grid-template-columns: minmax(0, 1fr) minmax(290px, .84fr); align-items: center; gap: 3px 36px; }
+  .revelation-player-info { grid-column: 1; }
+  .revelation-player-info h2 { font-size: 15px; }
+  .revelation-seek { grid-column: 2; grid-row: 1; }
+  .revelation-transport { grid-column: 2; }
+}
+@media (max-height: 450px) and (orientation: landscape) {
+  .revelation-player { padding-block: 7px; }
+  .revelation-player > .revelation-width { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; align-items: center; }
+  .revelation-transport { grid-column: 2; grid-row: 1; }
+  .revelation-seek { grid-column: 1 / -1; grid-row: 2; margin-top: 2px; }
+}
